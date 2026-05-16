@@ -1,11 +1,12 @@
 
-import Header from './sectionone.jsx';
-
+import Header from './componets/sectionone.jsx';
+import SectionTwo from './componets/sectionTwo.jsx';
 function App() {
 
   return (
     <>
       <Header />  
+      <SectionTwo />
     </>
   )
 }
