@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+
 function sectionone() {
   return (
     <section className="section-1">
@@ -10,8 +12,8 @@ function sectionone() {
         </ul>
 
          <ul className="head-2">
-             <li className="list-2">sign in</li>
-             <li className="list-2">log in</li>
+             <li className="list-2"><Link to="/signup" className="nav-link">sign up</Link></li>
+             <li className="list-2"><Link to="/login" className="nav-link">log in</Link></li>
         </ul>
       {/* <ul className="list">Home</ul>
       <ul className="list">About us</ul>
